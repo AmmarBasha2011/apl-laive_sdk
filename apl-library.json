@@ -1,0 +1,20 @@
+{
+  "name": "laive_sdk",
+  "package": "laive-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة laive_sdk — مكتبة laive للغة APL للغة APL",
+  "description": "مكتبة laive للغة APL. كلمات عربية للغة APL تلف حزمة laive.",
+  "entry": "laive_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "laive-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "laive_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-laive_sdk"
+}
